@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Post 9 – Intersection pada ERD</title>
+  <style>
+    body {margin:0; font-family:Arial,sans-serif; background:#0a1a2f; color:#d9d9d9; text-align:center;}
+    header {background:#001f3f; padding:15px;}
+    header h1 {margin:0; color:#fff;}
+    nav {margin-top:10px;}
+    nav a {color:#fff; margin:0 12px; text-decoration:none;}
+    nav a:hover {text-decoration:underline;}
+    main {max-width:800px; margin:25px auto; padding:20px; background:rgba(255,255,255,0.05); border-radius:8px;}
+    img {border-radius:8px; margin:10px 0; width:220px;}
+    footer {background:#001f3f; padding:10px; margin-top:30px; color:#fff;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>BLOG PRIBADI</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="post1.html">Post 1</a>
+      <a href="post2.html">Post 2</a>
+      <a href="post3.html">Post 3</a>
+      <a href="post4.html">Post 4</a>
+      <a href="post5.html">Post 5</a>
+      <a href="post6.html">Post 6</a>
+      <a href="post7.html">Post 7</a>
+      <a href="post8.html">Post 8</a>
+      <a href="post9.html">Post 9</a>
+      <a href="post10.html">Post 10</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Post 9 – Intersection pada ERD</h1>
+    <p>
+      Dalam Entity Relationship Diagram (ERD), <b>Intersection</b> adalah entitas yang muncul sebagai hasil dari hubungan many-to-many antara dua entitas utama. 
+      Intersection digunakan untuk memecah relasi banyak ke banyak (M:N) menjadi dua relasi one-to-many (1:M).  
+      Dengan cara ini, data menjadi lebih terstruktur, mudah dikelola, dan menghindari duplikasi.
+    </p>
+
+    <p>
+      Contohnya, dalam hubungan antara <b>Mahasiswa</b> dan <b>Mata Kuliah</b>, setiap mahasiswa bisa mengambil banyak mata kuliah, 
+      dan setiap mata kuliah bisa diambil oleh banyak mahasiswa. Maka kita buat entitas <b>KRS</b> sebagai Intersection 
+      yang berisi atribut seperti <i>ID_Mahasiswa</i>, <i>ID_MataKuliah</i>, dan <i>Nilai</i>. 
+      Dengan begitu, hubungan menjadi lebih jelas dan efisien secara desain database.
+    </p>
+
+    <p>
+      Untuk lebih memahami konsep ini, berikut video YouTube yang menjelaskan dan menampilkan 5 kasus Intersection pada ERD:
+    </p>
+
+    <a href="https://youtu.be/HY6DSofZ5eY" target="_blank">🎥 Tonton Video 5 Kasus Intersection di YouTube</a>
+  </main>
+
+  <footer>
+    <p>© 2025 Tugas Basis Data – Intersection pada ERD</p>
+  </footer>
+</body>
+</html>
